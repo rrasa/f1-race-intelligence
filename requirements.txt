@@ -1,0 +1,7 @@
+pandas
+numpy
+requests
+xgboost-cpu==3.4.1
+scikit-learn
+fastapi
+uvicorn
