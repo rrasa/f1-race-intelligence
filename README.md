@@ -8,6 +8,16 @@ Dashboard ini mengajak kamu membandingkan dua putaran pada jarak yang sama, menc
 
 <img src="dist/red-bull-racing.png" alt="Mobil Red Bull Racing musim 2024" width="43%"> <img src="dist/ferrari.png" alt="Mobil Ferrari musim 2024" width="43%">
 
+## Dari mana selisih 1,481 detik berasal?
+
+| Sektor | Verstappen | Leclerc | Keunggulan Verstappen |
+| --- | ---: | ---: | ---: |
+| S1 | 26,877 dtk | 27,189 dtk | 0,312 dtk |
+| S2 | 27,614 dtk | 28,364 dtk | **0,750 dtk** |
+| S3 | 27,254 dtk | 27,673 dtk | 0,419 dtk |
+
+**Sektor kedua menyumbang 50,6% dari selisih waktu.** Perbandingan ini memakai lap 43 Verstappen dan lap 33 Leclerc. Kondisi ban dan bahan bakar bisa berbeda. Untuk menilai hasil balapan sepanjang 53 lap, lanjutkan ke simulasi strategi dan tayangan ulang.
+
 ## Coba di Monza
 
 1. Pilih **Monza → Race** di tab **Telemetry**. Geser kursor pada grafik untuk melihat kecepatan, throttle, rem, gigi, dan selisih waktu di titik yang sama. Delta negatif berarti pembalap pertama lebih cepat sampai titik itu.
