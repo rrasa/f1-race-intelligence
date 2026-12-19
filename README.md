@@ -1,6 +1,17 @@
 # F1 Analytics — Race Intelligence
 
-[**Buka dashboard**](https://f1-race-intelligence-gamma.vercel.app/) · [Portofolio Rasya](https://rasya-portfolio-taupe.vercel.app/) · [Sumber data OpenF1](https://openf1.org/)
+[**Buka dashboard**](https://f1-race-intelligence-gamma.vercel.app/) · [Portofolio Rasya](https://rasya-portfolio-taupe.vercel.app/) · [Sumber data OpenF1](https://openf1.org/) · [Notebook](analysis-check.ipynb) · [CI](https://github.com/rrasa/f1-race-intelligence/actions/workflows/check-results.yml)
+
+**Di sektor mana Verstappen paling banyak mengungguli Leclerc pada lap terbaik masing-masing?**
+
+Sektor kedua menyumbang 0,750 dari selisih 1,481 detik di Monza. Lap terbaik tidak memperhitungkan semua pit stop dan kondisi sepanjang balapan. Leclerc memenangi balapan.
+
+<details>
+<summary>Periksa angka di atas</summary>
+
+Dari folder utama repo, jalankan `python verify_results.py` (Python 3.10+). Pemeriksaan memakai data olahan di repo. Skor tersimpan dibaca dari ekspor model. Skrip ini tidak melatih ulang model atau memvalidasi sumber mentah.
+
+</details>
 
 Di Monza 2024, Max Verstappen mencatat lap tercepatnya dalam **1:21,745** dan Charles Leclerc dalam **1:23,226**. Leclerc tetap memenangi balapan. Di mana Verstappen mendapat keunggulan 1,481 detik itu, dan bagaimana strategi pit memengaruhi waktu total?
 
