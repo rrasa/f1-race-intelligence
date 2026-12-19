@@ -1,6 +1,8 @@
 # F1 Analytics — Race Intelligence
 
-[**Buka dashboard**](https://f1-race-intelligence-gamma.vercel.app/) · [Portofolio Rasya](https://rasya-portfolio-taupe.vercel.app/) · [Sumber data OpenF1](https://openf1.org/) · [Notebook](analysis-check.ipynb) · [CI](https://github.com/rrasa/f1-race-intelligence/actions/workflows/check-results.yml)
+[![Lihat Notebook Kaggle](https://img.shields.io/badge/Lihat%20Notebook%20Kaggle-152844?style=for-the-badge&logo=kaggle&logoColor=40C4FF)](https://www.kaggle.com/code/rasyasamrid/monza-2024-where-did-verstappen-gain-time)
+
+[**Buka dashboard**](https://f1-race-intelligence-gamma.vercel.app/) · [Portofolio Rasya](https://rasya-portfolio-taupe.vercel.app/) · [Sumber data OpenF1](https://openf1.org/) · [GitHub Notebook](analysis-check.ipynb) · [CI](https://github.com/rrasa/f1-race-intelligence/actions/workflows/check-results.yml)
 
 **Di sektor mana Verstappen paling banyak mengungguli Leclerc pada lap terbaik masing-masing?**
 
